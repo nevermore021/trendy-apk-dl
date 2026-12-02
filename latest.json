@@ -1,0 +1,19 @@
+{
+  "version": "1.0.28",
+  "versionCode": 4015,
+  "packageName": "shop.trendy.app",
+  "releaseDate": "2026-12-02",
+  "releaseDateFa": "1405/09/11",
+  "apkUrl": "https://github.com/nevermore021/trendy-apk-dl/releases/download/v1.0.28/trendy-1.0.28-universal.apk",
+  "sha256": "C8CB036BFF80E81DB030C719C971AABC1A6BC5CFF990EB0CF6C961E7F2AB8CB5",
+  "sizeBytes": 29434239,
+  "minAndroidVersion": "6.0 (API 23)",
+  "targetSdk": 35,
+  "releaseNotes": [
+    "به‌روزرسانی نرخ لیر و یکسان‌سازی منبع نرخ در تمام بخش‌های قیمت‌گذاری",
+    "بهبود پایداری اتصال شبکه، تلاش مجدد و مدیریت خطا",
+    "رفع خطاهای ساخت نسخه Release و به‌روزرسانی وابستگی‌ها",
+    "نسخه‌بندی جدید: 1.0.28 با Version Code 4015"
+  ],
+  "signatureSha256": "57:E2:B0:F6:6E:16:20:D2:98:A6:42:16:95:DE:B9:2E:17:1E:05:15:9F:0B:53:3E:44:93:4D:B3:0B:15:03:F5"
+}
